@@ -1,0 +1,124 @@
+*{
+    padding: 0;
+    margin: 0;
+    /* box-sizing: border-box; */
+    background-color: rgb(5, 5, 10);
+    background-size: cover;
+    background-repeat: no-repeat;
+    scroll-behavior: smooth;
+}
+body {
+  overflow-x: hidden;
+}
+
+.NavBar{
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   flex-wrap: wrap;
+   height: 180px;
+  transition:2s ease-in-out 0.5s ;
+}
+.NavBar:hover{
+   background-color:#0d1117;
+}
+.DP{
+    height: 120px;
+    width: 120px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-image: url(Gemini_Generated_Image_tspza1tspza1tspz.png);
+    background-size: cover;
+    margin-left: 80px;
+    margin-top: 20px;
+    
+}
+.Menu{
+    margin: 0 20px;
+  position: static;
+}
+.Menu a{
+    color: white;
+    text-decoration: none;
+    font-size: x-large;
+    font-weight: 900;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: none;
+}
+.heading{
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+.heading h1{
+    margin-bottom: 15px;
+    font-weight: bolder;
+    
+}
+.heading p{
+  
+    font-size: large;
+    color: grey;
+    font-weight: bolder;
+    
+}
+.skills{
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  
+}
+.box{
+    height: 200px;
+    width: 220px;
+    padding: 20px 0px 15px;
+    border: 2px solid rgba(221, 207, 207, 0.459);
+    margin-top: 30px;
+    transition: border 4s ease-in-out 1s;
+}
+.box:hover{
+   transform: translateY(-10px);
+}
+.boxcontent{
+    color: white;
+}
+ .meter{
+    text-align: center;
+    position: relative;
+    top: 140px;
+ }
+ .name{
+    text-align: center;
+    position: relative;
+    top: 120px;
+    font-weight: 800;
+    font-size: large;
+ }
+ .icon i{
+    text-align: center;
+    transform: scale(4);
+    position: relative;
+    left: 100px;
+    top: 50px;
+}
+.COPYRIGHT{
+    height: 120px;
+    background-color: #0d1117;
+    margin-top: 12px;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+.COPYRIGHT a{
+    text-decoration: none;
+    background-color: #0d1117;
+    color: white;
+}
+    

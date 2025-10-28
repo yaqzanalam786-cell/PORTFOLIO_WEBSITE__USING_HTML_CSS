@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(pexels-markusspiske-1089440.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.NavBar{
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   flex-wrap: wrap;
+   height: 180px;
+  transition:2s ease-in-out 0.5s ;
+}
+.NavBar:hover{
+   background-color:#0d1117;
+}
+.DP{
+    height: 120px;
+    width: 120px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-image:  url(Gemini_Generated_Image_tspza1tspza1tspz.png);
+    background-size: cover;
+    margin-left: 80px;
+    margin-top: 20px;
+    
+}
+.Menu{
+    
+   margin: 0 20px;
+  position: static;
+}
+.Menu a{
+    color: white;
+    text-decoration: none;
+    font-size: x-large;
+    font-weight: 900;
+    font-family: 'Times New Roman', Times, serif;
+}
+.HeroSec{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.herocontent{
+    color: white;
+    margin-right: 280px;
+    margin-top: 50px;
+    line-height:55px;
+    font-size: x-large;
+     animation: fadeSlide 1.5s ease-in-out;
+}
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.herocontent h1{
+    text-shadow: 3px 1.5px 2px rgb(22, 20, 20);
+}
+.herocontent h2{
+    font-weight: 400;
+    text-shadow: 2.4px 1px 2px  rgb(22, 20, 20);
+}
+.herocontent h3{
+    font-weight: 100;
+    position: relative;
+    left: 5px;
+    bottom: 20px;
+    text-shadow: 2.4px 1px 2px  rgb(22, 20, 20);
+}
+.herocontent a{
+    text-decoration: none;
+    color: white;
+    border: 2px solid wheat;
+    background-color: grey;
+    margin-left: 9px;
+    padding: 15px;
+}
+.herocontent a:hover{
+    background-color: rgb(54, 50, 50);
+    border: 4px solid wheat;
+}
+.heroimg img{
+    height: 300px;
+    width: 500px;
+    margin-top: 50px;
+    transition-property: all;
+    transition-duration: infinite;
+    transition-timing-function: ease-in-out;
+    transition-delay: 0s;
+    animation: imgpop 2s ease-in-out 0s infinite alternate-reverse both;
+}
+.heroimg:hover{
+    transform: scale(1.2);
+}
+@keyframes imgpop{
+    0%{
+        transform: translateY(10px);
+        
+    }
+    100%{
+         transform: translateY(-10px);
+        
+    }
+}
+.COPYRIGHT{
+    height: 120px;
+    background-color: #0d1117;
+    margin-top: 12px;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+.COPYRIGHT a{
+    text-decoration: none;
+    background-color: #0d1117;
+    color: white;
+}
+
+/* Skill Page */
+    
+
+    
+
+    
+    
+    
+    
+    
+   
+
+   
+    
+    
+
+   
+   
+
+
+   
+   
+    
+
+
+
+    
+    
+    
+   
+    
+    
